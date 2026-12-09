@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Burrito Bassols · CECyT 8 “Narciso Bassols” · IPN</title>
+<meta name="description" content="Portal estudiantil del CECyT 8 Narciso Bassols (IPN): avisos, carreras, guías, videos, StudyHub y BurritoBot (asistente con IA). Proyecto estudiantil independiente.">
+<meta name="theme-color" content="#42111d">
+<meta name="author" content="Proyecto estudiantil Burrito Bassols">
+<meta name="robots" content="index,follow">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Burrito Bassols · CECyT 8 Narciso Bassols">
+<meta property="og:description" content="Avisos, trámites, materiales de estudio, StudyHub y BurritoBot en un solo lugar. Proyecto estudiantil del CECyT 8 (IPN).">
+<meta property="og:url" content="https://burrito-bassols.onrender.com/">
+<meta property="og:site_name" content="Burrito Bassols">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Burrito Bassols · CECyT 8 Narciso Bassols">
+<meta name="twitter:description" content="Portal estudiantil con StudyHub y asistente IA. Proyecto independiente del CECyT 8 (IPN).">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🫏</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/css/main.css">
+</head>
+
+<body>
+<!-- Aviso de proyecto estudiantil -->
+<div class="banner-proyecto" role="status">
+  <div class="wrap">
+    <strong>Proyecto estudiantil independiente</strong>
+    · No es el sitio oficial del CECyT 8 ni del IPN.
+    Confirma siempre fechas y requisitos en
+    <a href="https://www.cecyt8.ipn.mx/" target="_blank" rel="noopener">cecyt8.ipn.mx</a>.
+  </div>
+</div>
+
+<header>
+  <div class="wrap hbar">
+    <a class="brand" href="#inicio"><img src="/static/logo.png" alt="" class="logo" onerror="this.remove()"><span class="sigla">IPN</span><span><b>CECyT 8 “Narciso Bassols”</b><small>Burrito Bassols</small></span></a>
+    <nav><a href="#avisos">Avisos</a><a href="#conocenos">Conócenos</a><a href="#oferta">Oferta educativa</a><a href="#estudiantes">Estudiantes</a><a href="#docentes">Docentes</a><a href="#studyhub">StudyHub</a><a href="#proyecto">El proyecto</a></nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <div class="hero"><div class="wrap">
+    <h1>La Técnica al Servicio de la Patria</h1>
+    <p>Avisos, trámites, carreras, guías y videos por materia, y StudyHub para organizar tu progreso. Todo en un solo lugar, con BurritoBot para resolver tus dudas.</p>
+    <div class="cta"><a class="btn solid" href="#oferta">Explorar carreras y materias</a><button class="btn line" onclick="openChat()">Hablar con BurritoBot</button></div>
+  </div></div>
+
+  <div class="quick"><div class="wrap">
+    <a href="https://www.saes.cecyt8.ipn.mx/" target="_blank" rel="noopener">Acceso al SAES</a>
+    <a href="https://outlook.office365.com/mail/" target="_blank" rel="noopener">Correo institucional</a>
+    <a href="https://cecyt8.ipn.mx/estudiantes/gestion-escolar.html" target="_blank" rel="noopener">Gestión Escolar</a>
+    <a href="https://www.ipn.mx/calendario-academico.html" target="_blank" rel="noopener">Calendario oficial IPN</a>
+  </div></div>
+
+  <div class="kpis"><div class="wrap" id="kpis"></div></div>
+
+  <section class="blk" id="avisos"><div class="wrap"><h2>Avisos importantes</h2><p class="lead">Convocatorias y comunicados del semestre 27/1, tomados del sitio oficial del plantel.</p><div class="grid" id="g-avisos"></div></div></section>
+
+  <section class="blk alt" id="conocenos"><div class="wrap"><h2>Conócenos</h2><p class="lead">Historia, organización y compromisos del plantel. Cada tarjeta lleva a la página oficial.</p><div class="grid" id="g-conocenos"></div></div></section>
+  <section class="blk alt" id="oferta"><div class="wrap"><h2>Oferta educativa</h2><p class="lead">Elige una carrera para ver su descripción y sus materias por semestre. Toca una materia para ver sus videos y recursos.</p>
+<div class="tabs" id="tabs"></div><div class="panel" id="panel"></div></div></section>
+  <section class="blk" id="estudiantes"><div class="wrap"><h2>Estudiantes</h2><p class="lead">Trámites, apoyos y servicios para tu vida académica.</p><div class="grid" id="g-estudiantes"></div></div></section>
+  <section class="blk alt" id="docentes"><div class="wrap"><h2>Docentes</h2><p class="lead">Información para la planta docente.</p><div class="grid" id="g-docentes"></div></div></section>
+
+  <section class="blk" id="studyhub"><div class="wrap"><h2>StudyHub</h2><p class="lead">Organiza tus materias, tareas y exámenes, y pide a BurritoBot un análisis de tu progreso. Puedes usarlo sin cuenta (datos solo en este dispositivo) o registrarte para sincronizarlos.</p><div class="sh" id="sh"></div></div></section>
+</main>
+
+  <section class="blk" id="proyecto"><div class="wrap"><h2>El proyecto</h2><p class="lead">Burrito Bassols reúne en un solo lugar lo que un alumno del CECyT 8 busca en varios sitios: información clara, material de estudio y una herramienta para organizarse.</p>
+  <div class="grid">
+   <article class="card"><h3>Para quién</h3><p>Alumnos del plantel, y en el futuro docentes y personal, que necesitan encontrar avisos, trámites y apoyo para estudiar sin dar vueltas por otras páginas.</p></article>
+   <article class="card"><h3>Qué ofrece</h3><p>Información del plantel dentro de la página, carreras con materias por semestre, guías y videos de las academias, StudyHub y un asistente con inteligencia artificial.</p></article>
+   <article class="card"><h3>Cómo funciona</h3><p>Aplicación web con servidor en Python (Flask), base de datos para las cuentas y la API de Gemini para el asistente y el asesor de estudio.</p></article>
+   <article class="card"><h3>Privacidad</h3><p>Las cuentas son opcionales. Las contraseñas se guardan cifradas, a la IA solo se envían calificaciones y pendientes (sin nombre ni correo), y cada persona puede borrar su cuenta.</p></article>
+   <article class="card"><h3>Hacia dónde va</h3><p>Horarios de atención registrados por los propios docentes, lectura de boletas con foto, más videos verificados y avisos que se actualicen solos.</p></article>
+  </div></div></section>
+
+  <dialog id="adlg"><div id="adc"></div></dialog>
+<dialog id="dlg"><button class="x" onclick="dlg.close()" aria-label="Cerrar">×</button><div id="dc"></div></dialog>
+<footer><div class="wrap fcols">
+ <div><b>Burrito Bassols</b><p class="aviso-oficial">Proyecto estudiantil independiente · <strong>no es el sitio oficial</strong> del CECyT 8 ni del IPN. La información del plantel se toma de <a href="https://www.cecyt8.ipn.mx/" target="_blank" rel="noopener">cecyt8.ipn.mx</a>. Confirma siempre fechas, requisitos y comunicados en los documentos oficiales del plantel.</p></div>
+ <div><b>Enlaces</b><p><a href="https://www.cecyt8.ipn.mx/" target="_blank" rel="noopener">Sitio oficial del CECyT 8</a><br><a href="https://www.saes.cecyt8.ipn.mx/" target="_blank" rel="noopener">SAES</a><br><a href="https://www.ipn.mx/calendario-academico.html" target="_blank" rel="noopener">Calendario IPN</a></p></div>
+ <div><b>Plantel</b><p>Av. de las Granjas 618, Col. Santo Tomás, Azcapotzalco, C.P. 02020, CDMX<br>Tel. 55 5729 6000, ext. 64049 y 64021</p></div>
+</div></footer>
+
+<button id="fab" onclick="openChat()" aria-label="Abrir chat con BurritoBot"><span aria-hidden="true">🫏</span> BurritoBot</button>
+
+<section id="chat" role="dialog" aria-label="Chat con BurritoBot">
+  <div class="ch-head"><div class="avatar" aria-hidden="true">🫏</div><div><b>BurritoBot</b><small>Asistente politécnico del CECyT 8</small></div><button onclick="closeChat()" aria-label="Cerrar chat">×</button></div>
+  <div id="msgs" aria-live="polite"></div>
+  <div class="sug" id="sug">
+    <button data-q="¿Cómo llego al CECyT 8?">Cómo llegar</button>
+    <button data-q="Explícame integración por partes">Integración por partes</button>
+    <button data-q="¿Qué es una ACL?">ACL en redes</button>
+  </div>
+  <form id="form" autocomplete="off"><input id="inp" maxlength="1500" placeholder="Escribe tu pregunta…" aria-label="Mensaje"><button id="send" type="submit">Enviar</button></form>
+</section>
+
+<script src="/static/js/app.js" defer></script>
+
+</body>
+</html>

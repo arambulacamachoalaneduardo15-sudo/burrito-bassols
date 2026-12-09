@@ -1,0 +1,30 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Env y secretos
+.env
+.env.*
+!.env.example
+
+# Base de datos local
+*.db
+*.sqlite3
+
+# Sistema / IDE
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Empaquetado
+dist/
+build/
+*.tar.gz

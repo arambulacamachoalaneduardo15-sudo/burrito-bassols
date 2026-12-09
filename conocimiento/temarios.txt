@@ -1,0 +1,25 @@
+TEMARIOS
+CÁLCULO INTEGRAL
+- Integral indefinida y definida; antiderivadas; Teorema Fundamental del Cálculo.
+- Métodos: sustitución, INTEGRACIÓN POR PARTES, fracciones parciales, sustitución trigonométrica.
+- Por partes: ∫u dv = u·v − ∫v du. Elegir u con LIATE (Logarítmica, Inversa trigonométrica, Algebraica, Trigonométrica, Exponencial). Ej.: ∫x·eˣ dx = x·eˣ − eˣ + C. Ej.: ∫ln(x)dx = x·ln x − x + C. Si la integral se repite (eˣ·sen x) se aplica dos veces y se despeja.
+- Aplicaciones: área entre curvas, volúmenes de revolución (discos, arandelas, capas), valor promedio.
+PROGRAMACIÓN EN JAVA
+- Tipos de datos, operadores, condicionales, ciclos, arreglos, métodos. POO: clases, objetos, encapsulamiento, herencia, polimorfismo, interfaces, ArrayList, excepciones (try/catch/finally).
+- JAVA SWING: JFrame, JPanel, JLabel, JTextField, JButton, JTable; layouts (BorderLayout, FlowLayout, GridLayout); eventos con ActionListener; JOptionPane. Ejemplo:
+```java
+JFrame f = new JFrame("Hola IPN");
+JButton b = new JButton("Saludar");
+b.addActionListener(e -> JOptionPane.showMessageDialog(f, "¡Huélum!"));
+f.add(b); f.setSize(300,150);
+f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE); f.setVisible(true);
+```
+- Bases de datos desde Java con JDBC.
+BASES DE DATOS (MySQL WORKBENCH)
+- Modelo entidad-relación, llaves primarias y foráneas, normalización (1FN, 2FN, 3FN), diagrama EER, Forward Engineer.
+- SQL: CREATE/ALTER/DROP, INSERT/UPDATE/DELETE, SELECT con WHERE, ORDER BY, GROUP BY, HAVING, JOIN (INNER, LEFT, RIGHT), subconsultas, COUNT/SUM/AVG, vistas y procedimientos almacenados básicos.
+REDES (CISCO PACKET TRACER)
+- OSI y TCP/IP, IPv4, subnetting/VLSM, VLAN y trunking 802.1Q, routing estático.
+- EIGRP: vecinos, tabla topológica, métrica (ancho de banda y retardo), sistema autónomo. Config: `router eigrp 100` → `network 192.168.1.0 0.0.0.255` → `no auto-summary`. Verificar: `show ip eigrp neighbors`, `show ip route`, `show ip protocols`.
+- ACL: estándar (1-99, filtran por origen, cerca del destino) y extendidas (100-199, protocolo/origen/destino/puerto, cerca del origen). Se evalúan de arriba hacia abajo con "deny any" implícito. Ej.: `access-list 101 permit tcp 192.168.10.0 0.0.0.255 any eq 80` y `ip access-group 101 in`. Verificar: `show access-lists`.
+- Seguridad básica: contraseñas, SSH, port security.

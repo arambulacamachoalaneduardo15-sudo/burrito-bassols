@@ -1,0 +1,9 @@
+DATOS DEL PLANTEL (verificados con fuentes oficiales del IPN; revisa y completa)
+- Nombre: Centro de Estudios Científicos y Tecnológicos No. 8 "Narciso Bassols" (CECyT 8), IPN. Nivel medio superior. Lema: "La Técnica al Servicio de la Patria".
+- Dirección: Av. de las Granjas No. 618, Alcaldía Azcapotzalco, Ciudad de México. (Los documentos oficiales mencionan las colonias Santo Tomás y Jardín Azpeitia y los C.P. 02020 y 02530; confirma cuál usar.)
+- Teléfono: 55 5729 6000, extensiones 64049 y 64021.
+- Sitio web oficial: https://www.cecyt8.ipn.mx
+- Correo del plantel: cecyt8@ipn.mx. Gestión Escolar: dge.cecyt8@ipn.mx
+- Sistema SAES (reinscripción, calificaciones, citas): www.saes.cecyt8.ipn.mx
+- Redes de transporte: [COMPLETA: Metro/Metrobús/rutas cercanas a Av. de las Granjas 618, verificadas por ti.]
+- Horarios de turnos, calendario escolar y fechas de trámites: [COMPLETA o deja que actualizar_conocimiento.py los traiga del sitio.]

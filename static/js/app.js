@@ -227,3 +227,25 @@ async function shAnalizar(){const o=document.getElementById("aout");o.innerHTML=
  document.getElementById("kpis").innerHTML=[[CARRERAS.length-1,"carreras técnicas"],[6,"semestres con materias"],[nG,"guías y materiales"],[nV,"videos de las academias"]].map(([n,t])=>`<div><b>${n}</b><span>${t}</span></div>`).join("")}
 shSync();
 shGo("inicio");
+
+/* ---- Galería del plantel: se muestra solo si hay fotos disponibles ---- */
+(function(){
+  const sec=document.getElementById("galeria"); if(!sec) return;
+  sec.querySelectorAll("figure").forEach(f=>{
+    const im=f.querySelector("img");
+    const ok=()=>{sec.hidden=false}, no=()=>f.remove();
+    if(im.complete){ im.naturalWidth?ok():no(); }
+    else{ im.addEventListener("load",ok); im.addEventListener("error",no); }
+  });
+})();
+
+/* ---- Menú: marca la sección visible ---- */
+(function(){
+  const links=[...document.querySelectorAll("header nav a[href^='#']")];
+  if(!links.length||!("IntersectionObserver" in window)) return;
+  const map=new Map(links.map(a=>[a.getAttribute("href").slice(1),a]));
+  const io=new IntersectionObserver(es=>{
+    es.forEach(e=>{ if(e.isIntersecting){ links.forEach(a=>a.classList.remove("on")); const a=map.get(e.target.id); if(a) a.classList.add("on"); } });
+  },{rootMargin:"-30% 0px -60% 0px"});
+  map.forEach((_,id)=>{ const el=document.getElementById(id); if(el) io.observe(el); });
+})();

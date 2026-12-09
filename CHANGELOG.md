@@ -1,5 +1,15 @@
 # Changelog
 
+## Rediseño visual y fotos
+
+- Encabezado más sobrio: enlaces con indicador de la sección activa (JS con `IntersectionObserver`).
+- Hero en dos columnas con ilustración SVG propia; la etiqueta "CECyT 8 · Narciso Bassols · IPN" conserva su escritura.
+- Indicadores (KPIs), tarjetas, sombras y pie de página con mejor jerarquía y espaciado; respeta `prefers-reduced-motion`.
+- Nueva sección **"El plantel"**: galería que solo aparece si existen `static/img/foto-1.webp` ... `foto-6.webp`.
+- `tools/optimizar_fotos.py`: redimensiona, comprime y elimina metadatos GPS de las fotos antes de publicarlas. Ver `static/img/LEEME.md`.
+- Vista previa al compartir el enlace: `static/img/og.png` (1200x630) con `og:image` y `twitter:card=summary_large_image`.
+- Sin cambios en `app.py`, la API ni la base de datos.
+
 ## Fase 1 — Estabilidad y seguridad (backend)
 
 **Archivos:** `app.py` (modificado), `tests/` (nuevo), `requirements-dev.txt` (nuevo), `README.md` (nuevo).

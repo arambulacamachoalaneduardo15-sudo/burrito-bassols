@@ -16,11 +16,16 @@
 <meta property="og:description" content="Avisos, trámites, materiales de estudio, StudyHub y BurritoBot en un solo lugar. Proyecto estudiantil del CECyT 8 (IPN).">
 <meta property="og:url" content="https://burrito-bassols.onrender.com/">
 <meta property="og:site_name" content="Burrito Bassols">
+<meta property="og:image" content="https://burrito-bassols.onrender.com/static/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Burrito Bassols, portal estudiantil del CECyT 8 Narciso Bassols">
 
 <!-- Twitter -->
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Burrito Bassols · CECyT 8 Narciso Bassols">
 <meta name="twitter:description" content="Portal estudiantil con StudyHub y asistente IA. Proyecto independiente del CECyT 8 (IPN).">
+<meta name="twitter:image" content="https://burrito-bassols.onrender.com/static/img/og.png">
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🫏</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -48,10 +53,23 @@
 </header>
 
 <main id="inicio">
-  <div class="hero"><div class="wrap">
-    <h1>La Técnica al Servicio de la Patria</h1>
-    <p>Avisos, trámites, carreras, guías y videos por materia, y StudyHub para organizar tu progreso. Todo en un solo lugar, con BurritoBot para resolver tus dudas.</p>
-    <div class="cta"><a class="btn solid" href="#oferta">Explorar carreras y materias</a><button class="btn line" onclick="openChat()">Hablar con BurritoBot</button></div>
+  <div class="hero"><div class="wrap hero-grid">
+    <div class="hero-txt">
+      <p class="eyebrow">CECyT 8 · Narciso Bassols · IPN</p>
+      <h1>La Técnica al Servicio de la Patria</h1>
+      <p class="hero-lead">Avisos, trámites, carreras, guías y videos por materia, y StudyHub para organizar tu progreso. Todo en un solo lugar, con BurritoBot para resolver tus dudas.</p>
+      <div class="cta"><a class="btn solid" href="#oferta">Explorar carreras y materias</a><button class="btn line" onclick="openChat()">Hablar con BurritoBot</button></div>
+    </div>
+    <svg class="hero-art" viewBox="0 0 400 400" role="img" aria-label="Ilustración decorativa: engrane y circuito" focusable="false">
+      <defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#e0a3b3" stop-opacity=".75"/></linearGradient></defs>
+      <g fill="none" stroke="rgba(255,255,255,.22)" stroke-width="1.5"><circle cx="200" cy="200" r="190"/><circle cx="200" cy="200" r="150"/><circle cx="200" cy="200" r="110"/></g>
+      <g fill="none" stroke="url(#hg)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="200" cy="200" r="52"/><circle cx="200" cy="200" r="20"/>
+        <path d="M200 120v-30M200 310v-30M120 200H90M310 200h-30M143 143l-21-21M278 278l-21-21M257 143l21-21M122 278l21-21"/>
+        <path d="M60 330h70l25-25h60M340 70h-60l-25 25M340 330h-50l-20-20M60 70h50l20 20" stroke-width="2.5" opacity=".8"/>
+      </g>
+      <g fill="#fff"><circle cx="60" cy="330" r="6"/><circle cx="340" cy="70" r="6"/><circle cx="340" cy="330" r="6"/><circle cx="60" cy="70" r="6"/></g>
+    </svg>
   </div></div>
 
   <div class="quick"><div class="wrap">
@@ -66,6 +84,15 @@
   <section class="blk" id="avisos"><div class="wrap"><h2>Avisos importantes</h2><p class="lead">Convocatorias y comunicados del semestre 27/1, tomados del sitio oficial del plantel.</p><div class="grid" id="g-avisos"></div></div></section>
 
   <section class="blk alt" id="conocenos"><div class="wrap"><h2>Conócenos</h2><p class="lead">Historia, organización y compromisos del plantel. Cada tarjeta lleva a la página oficial.</p><div class="grid" id="g-conocenos"></div></div></section>
+  <section class="blk" id="galeria" hidden aria-label="Fotografías del plantel"><div class="wrap"><h2>El plantel</h2><p class="lead">Algunos espacios del CECyT 8.</p>
+    <div class="galeria">
+      <figure><img src="/static/img/foto-1.webp" alt="Fotografía del plantel CECyT 8 (1)" width="1200" height="800" decoding="async"></figure>
+      <figure><img src="/static/img/foto-2.webp" alt="Fotografía del plantel CECyT 8 (2)" width="1200" height="800" decoding="async"></figure>
+      <figure><img src="/static/img/foto-3.webp" alt="Fotografía del plantel CECyT 8 (3)" width="1200" height="800" decoding="async"></figure>
+      <figure><img src="/static/img/foto-4.webp" alt="Fotografía del plantel CECyT 8 (4)" width="1200" height="800" decoding="async"></figure>
+      <figure><img src="/static/img/foto-5.webp" alt="Fotografía del plantel CECyT 8 (5)" width="1200" height="800" decoding="async"></figure>
+      <figure><img src="/static/img/foto-6.webp" alt="Fotografía del plantel CECyT 8 (6)" width="1200" height="800" decoding="async"></figure>
+    </div></div></section>
   <section class="blk alt" id="oferta"><div class="wrap"><h2>Oferta educativa</h2><p class="lead">Elige una carrera para ver su descripción y sus materias por semestre. Toca una materia para ver sus videos y recursos.</p>
 <div class="tabs" id="tabs"></div><div class="panel" id="panel"></div></div></section>
   <section class="blk" id="estudiantes"><div class="wrap"><h2>Estudiantes</h2><p class="lead">Trámites, apoyos y servicios para tu vida académica.</p><div class="grid" id="g-estudiantes"></div></div></section>
